@@ -1,0 +1,12 @@
+# 生成的图片输出
+generated-images/
+generated-videos/
+
+# Python 缓存
+__pycache__/
+*.pyc
+.env
+
+# 系统文件
+.DS_Store
+Thumbs.db
